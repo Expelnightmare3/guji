@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            padding: 30px 0;
+        }
+        .resume-container {
+            width: 900px;
+            min-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border: 2px solid #ddd;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        .section {
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .section-title {
+            font-size: 20px;
+            color: #2c3e50;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+        /* 核心三列布局，强制不换行 */
+        .base-info-wrapper {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            width: 100%;
+        }
+        .info-col {
+            flex-shrink: 0;
+            width: 32%;
+        }
+        .info-col p {
+            font-size: 15px;
+            margin-bottom: 8px;
+            line-height: 1.8;
+            color: #333;
+        }
+        .photo-col {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+        .photo-col img {
+            width: 140px;
+            height: 180px;
+            object-fit: cover;
+            border: 2px solid #ccc;
+            border-radius: 3px;
+        }
+        /* 列表样式 */
+        .list-style {
+            list-style: none;
+            padding-left: 10px;
+        }
+        .list-style li {
+            position: relative;
+            padding-left: 15px;
+            margin-bottom: 10px;
+            font-size: 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .list-style li::before {
+            content: "•";
+            color: #3498db;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        /* 视频样式 */
+        .video-box {
+            margin-top: 15px;
+            text-align: center;
+        }
+        .video-box video {
+            width: 80%;
+            max-width: 600px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- 第一部分：基本信息（严格三列） -->
+        <div class="section">
+            <h2 class="section-title">基本信息</h2>
+            <div class="base-info-wrapper">
+                <!-- 左列 -->
+                <div class="info-col">
+                    <p><strong>姓名：</strong>顾晨怡</p>
+                    <p><strong>电话：</strong>13771690857</p>
+                    <p><strong>性别：</strong>女</p>
+                    <p><strong>邮箱：</strong>2027877591@qq.com</p>
+                    <p><strong>民族：</strong>汉</p>
+                </div>
+                <!-- 中列 -->
+                <div class="info-col">
+                    <p><strong>专业：</strong>广播电视</p>
+                    <p><strong>出生年月：</strong>2006.7</p>
+                    <p><strong>毕业时间：</strong>2028</p>
+                    <p><strong>政治面貌：</strong>共青团员</p>
+                    <p><strong>毕业院校：</strong>淮阴师范学院</p>
+                </div>
+                <!-- 右列照片 -->
+                <div class="info-col photo-col">
+                    <img src="/微信图片_20260522144654_924_269.jpg" alt="个人照片">
+                </div>
+            </div>
+        </div>
+
+        <!-- 第二部分：教育背景 -->
+        <div class="section">
+            <h2 class="section-title">教育背景</h2>
+            <ul class="list-style">
+                <li>填写相关教育经历</li>
+            </ul>
+        </div>
+
+        <!-- 第三部分：实践经历（含视频） -->
+        <div class="section">
+            <h2 class="section-title">实践经历</h2>
+            <ul class="list-style">
+                <li>填写实践工作内容</li>
+            </ul>
+            <div class="video-box">
+                <video controls>
+                    <source src="/20260407_183707.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放
+                </video>
+            </div>
+        </div>
+
+        <!-- 第四部分：校园经历 -->
+        <div class="section">
+            <h2 class="section-title">校园经历</h2>
+            <ul class="list-style">
+                <li>填写校园任职、活动经历</li>
+            </ul>
+        </div>
+
+        <!-- 第五部分：技能与自我评价 -->
+        <div class="section">
+            <h2 class="section-title">技能与自我评价</h2>
+            <ul class="list-style">
+                <li>填写个人技能、自我描述</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
